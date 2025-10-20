@@ -1,0 +1,31 @@
+.class{
+    width: 70px;
+    border: 2px;
+    margin: 3px;
+    margin-left: 20px;
+}
+.password{
+    width: 70px;
+    border: 2px;
+    margin: 3px;
+    margin-left: 20px;
+}
+.btn{
+    width: 70px;
+    border: 2px;
+    margin: 3px;
+    margin-left: 56px;
+    background-color: gray;
+}
+.main_div{
+    border: 2px solid black;
+    width: 250px;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    margin-left: 320px;
+    margin-top: 200px;
+    background-color: gray;
+    color: white;
+
+}
